@@ -18,7 +18,11 @@
     "point_remplacement": "Dr FEY, Dr Eva HENRY (Dr Junior), Coline JURDIC (SASPAS) et Jennifer sont absents sur cette période.",
     "point_contact": "En cas d'urgence : contactez les collègues du cabinet médical de Polliat ou composez le 15.",
     "jours_avant_affichage": 14,
-    "tel": "0474304020"
+    "tel": "0474304020",
+    "jennifer_absente": true,
+    "comportement_demandes_medicales": "rdv_en_ligne",
+    "rdv_en_ligne_url": "https://rdv.caresquad.fr/maisondesante-polliat",
+    "comportement_demandes_admin": "reporter_retour_jennifer"
   },
   {
     "id": "conges-hiver-2027",
@@ -28,6 +32,10 @@
     "point_remplacement": "Dr FEY absent sur cette semaine.",
     "point_contact": "En cas d'urgence : contactez les collègues du cabinet médical de Polliat au 04 74 30 40 20 ou composez le 15.",
     "jours_avant_affichage": 14,
-    "tel": "0474304020"
+    "tel": "0474304020",
+    "jennifer_absente": true,
+    "comportement_demandes_medicales": "rdv_en_ligne",
+    "rdv_en_ligne_url": "https://rdv.caresquad.fr/maisondesante-polliat",
+    "comportement_demandes_admin": "reporter_retour_jennifer"
   }
 ]
