@@ -20,6 +20,7 @@
     "jours_avant_affichage": 14,
     "tel": "0474304020",
     "jennifer_absente": true,
+    "medecins_absents": true,
     "comportement_demandes_medicales": "rdv_en_ligne",
     "rdv_en_ligne_url": "https://rdv.caresquad.fr/maisondesante-polliat",
     "comportement_demandes_admin": "reporter_retour_jennifer"
@@ -34,6 +35,7 @@
     "jours_avant_affichage": 14,
     "tel": "0474304020",
     "jennifer_absente": true,
+    "medecins_absents": false,
     "comportement_demandes_medicales": "rdv_en_ligne",
     "rdv_en_ligne_url": "https://rdv.caresquad.fr/maisondesante-polliat",
     "comportement_demandes_admin": "reporter_retour_jennifer"
