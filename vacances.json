@@ -1,0 +1,33 @@
+[
+  {
+    "id": "conges-automne-2026",
+    "debut": "2026-10-08",
+    "fin": "2026-11-01",
+    "titre": "Absence du Dr FEY & de Jennifer (Assistante médicale)",
+    "point_remplacement": "Dr PEDUCASSE Aurélie assure le remplacement du 12 au 23 octobre (consultations les lundis, mercredis et vendredis uniquement).",
+    "point_contact": "Contact uniquement par téléphone au 04 28 36 00 70 (laissez un message vocal relevé par le secrétariat).",
+    "jours_avant_affichage": 14,
+    "tel": "0428360070",
+    "point_silvente": "Présente tous les mardis (consultations de médecine générale assurées au cabinet)."
+  },
+  {
+    "id": "conges-noel-2026",
+    "debut": "2026-12-23",
+    "fin": "2026-12-30",
+    "titre": "Congés de fin d'année : Cabinet du Dr FEY fermé",
+    "point_remplacement": "Dr FEY, Dr Eva HENRY (Dr Junior), Coline JURDIC (SASPAS) et Jennifer sont absents sur cette période.",
+    "point_contact": "En cas d'urgence : contactez les collègues du cabinet médical de Polliat ou composez le 15.",
+    "jours_avant_affichage": 14,
+    "tel": "0474304020"
+  },
+  {
+    "id": "conges-hiver-2027",
+    "debut": "2027-02-15",
+    "fin": "2027-02-21",
+    "titre": "Congés d'hiver : Absence du Dr FEY",
+    "point_remplacement": "Dr FEY absent sur cette semaine.",
+    "point_contact": "En cas d'urgence : contactez les collègues du cabinet médical de Polliat au 04 74 30 40 20 ou composez le 15.",
+    "jours_avant_affichage": 14,
+    "tel": "0474304020"
+  }
+]
