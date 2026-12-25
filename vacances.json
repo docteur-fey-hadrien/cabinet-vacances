@@ -31,13 +31,14 @@
     "fin": "2027-02-21",
     "titre": "Congés d'hiver : Absence du Dr FEY",
     "point_remplacement": "Dr FEY absent sur cette semaine.",
-    "point_contact": "En cas d'urgence : contactez les collègues du cabinet médical de Polliat au 04 74 30 40 20 ou composez le 15.",
+    "point_contact": "En cas d'urgence médicale, composez le 15. Les demandes administratives et renouvellements sont reportés au retour.",
     "jours_avant_affichage": 14,
-    "tel": "0474304020",
+    "tel": "0428360070",
     "jennifer_absente": true,
     "medecins_absents": false,
     "comportement_demandes_medicales": "rdv_en_ligne",
     "rdv_en_ligne_url": "https://rdv.caresquad.fr/maisondesante-polliat",
-    "comportement_demandes_admin": "reporter_retour_jennifer"
+    "comportement_demandes_admin": "reporter_retour_jennifer",
+    "comportement_renouvellement": "non_urgent_pharmacie_depannage"
   }
 ]
